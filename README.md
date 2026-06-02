@@ -1,16 +1,15 @@
-## Hi there 👋
+Olá! Eu sou o Davi 👋
 
-<!--
-**ChavesZssf/ChavesZssf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação e desenvolvedor em formação, apaixonado por tecnologia e por aprender coisas novas. Atualmente estudo Front-End, Python e Análise de Dados, buscando construir projetos que me desafiem e me ajudem a crescer profissionalmente.
 
-Here are some ideas to get you started:
+Além da programação, sou fã de filmes, RPG, futebol e videogames. Acredito que a curiosidade e a vontade de aprender são as ferramentas mais importantes para evoluir em qualquer área.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,git,github" />
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ChavesZssf&show_icons=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ChavesZssf)
+
+[LinkedIn](www.linkedin.com/in/davi-vinícius-1982122b6)
+
+[E-mail](davivini0925@gmail.com)
