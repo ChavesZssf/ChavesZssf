@@ -1,4 +1,4 @@
-Olá! Eu sou o Davi 👋
+Olá! Eu me chamo
 
 Estudante de Ciência da Computação e desenvolvedor em formação, apaixonado por tecnologia e por aprender coisas novas. Atualmente estudo Front-End, Python e Análise de Dados, buscando construir projetos que me desafiem e me ajudem a crescer profissionalmente.
 
